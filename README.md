@@ -20,4 +20,9 @@ npx skills add zzhang82/Agent-Memory-Bridge --skill amb
 npx skills add zzhang82/Agent-Memory-Bridge --skill amb-connect
 ```
 
-If you installed the old skills with `npx skills add zzhang82/Agent-Memory-Skills`, remove them and install the ones above.
+## If you installed the old skills
+
+- With the plugin: run `npx skills remove amb amb-connect` first, so the agent does not see both versions.
+- With other agents: the two `npx skills add` commands above overwrite the old skills. `npx skills update` does not, because it still looks here.
+
+Add `-g` if you installed them for all projects.
